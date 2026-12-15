@@ -69,3 +69,13 @@ SHELTER_RETURN_SATIETY_BONUS = 20  # Сытость, которую кошка �
 # Ежедневная бесплатная еда
 DAILY_FOOD_AMOUNT = 5  # Обычная выдача
 DAILY_FOOD_AMOUNT_IN_SHELTER = 2  # Выдача, пока кошка в приюте
+
+# Музыкальный модуль
+MUSIC_MAX_FILE_MB = 49  # Лимит Telegram для файлов от бота — 50 МБ
+MUSIC_COOLDOWN_SECONDS = 30  # Пауза между запросами одного пользователя
+MUSIC_TEMP_DIR = os.getenv("MUSIC_TEMP_DIR", "")  # Пусто — системный temp
+
+# Метаданные треков (аудио качается через yt-dlp, токены для этого не нужны)
+SPOTIFY_CLIENT_ID = os.getenv("SPOTIFY_CLIENT_ID")
+SPOTIFY_CLIENT_SECRET = os.getenv("SPOTIFY_CLIENT_SECRET")
+YANDEX_MUSIC_TOKEN = os.getenv("YANDEX_MUSIC_TOKEN")

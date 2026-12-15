@@ -19,3 +19,17 @@ OWM_API_KEY=your_openweathermap_api_key_here
 
 # ID чата для уведомлений о запуске бота (опционально)
 # DEV_CHAT_ID=-1002709445496
+
+# ===== Музыкальный модуль =====
+# Аудио качается через yt-dlp, для этого токены не нужны.
+# Токены ниже нужны только чтобы красиво показать название и исполнителя.
+
+# Spotify: developer.spotify.com -> Create app -> Client ID и Client Secret
+SPOTIFY_CLIENT_ID=
+SPOTIFY_CLIENT_SECRET=
+
+# Яндекс.Музыка: токен аккаунта (неофициальный API)
+YANDEX_MUSIC_TOKEN=
+
+# Куда складывать временные файлы (опционально, по умолчанию системный temp)
+# MUSIC_TEMP_DIR=/home/kiberrelk/bots/MellisaChatBot/tmp

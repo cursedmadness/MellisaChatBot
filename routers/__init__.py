@@ -8,6 +8,7 @@ from .hebao import hebao_router
 from .rules import rules_router
 from .moderation_commands import moderation_router
 from .help import help_router
+from .music import music_router
 from aiogram import Router
 
 main_router = Router() # подключение роутеров
@@ -17,6 +18,7 @@ main_router.include_router(admin_router) #Роутеры админ команд
 main_router.include_router(user_router) #Роутеры команд граждан
 main_router.include_router(waifu_cat_router) #Роутеры waifu/cat
 main_router.include_router(shelter_router) #Роутеры приюта
+main_router.include_router(music_router) #Роутеры музыки
 main_router.include_router(hebao_router) #Роутеры хэбао (инвентарь)
 main_router.include_router(rules_router) #Роутеры правил чата
 main_router.include_router(moderation_router) #Роутеры модерации
